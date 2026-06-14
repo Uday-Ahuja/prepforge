@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepForge — Mock Interviews</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/images/logo-placeholder.png" alt="PrepForge" width="28" height="28" />
+      <span>PrepForge</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link"><span class="sidebar-icon">📊</span><span>Dashboard</span></a>
+      <a href="dsa.html" class="sidebar-link"><span class="sidebar-icon">⚡</span><span>DSA Tracker</span></a>
+      <a href="company.html" class="sidebar-link"><span class="sidebar-icon">🏢</span><span>Company Hub</span></a>
+      <a href="resources.html" class="sidebar-link"><span class="sidebar-icon">📚</span><span>Resources</span></a>
+      <a href="experiences.html" class="sidebar-link"><span class="sidebar-icon">💬</span><span>Experiences</span></a>
+      <a href="mock-interview.html" class="sidebar-link active"><span class="sidebar-icon">🎯</span><span>Mock Interviews</span></a>
+      <a href="placement.html" class="sidebar-link"><span class="sidebar-icon">📋</span><span>My Applications</span></a>
+    </nav>
+    <div class="sidebar-logout">
+      <a href="index.html" class="sidebar-link logout-link"><span class="sidebar-icon">🚪</span><span>Logout</span></a>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div id="dashboardMain">
+
+    <!-- TOP BAR -->
+    <header id="topBar">
+      <h5 class="topbar-title">Mock Interviews</h5>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" aria-label="Notifications">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"/>
+          </svg>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="topbar-avatar">U</div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main id="dashboardContent">
+
+      <!-- MY SESSIONS -->
+      <div class="row g-3 mb-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Sessions Booked</p>
+            <h3 class="stat-value">3</h3>
+            <p class="stat-change neutral">Total so far</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Upcoming</p>
+            <h3 class="stat-value">1</h3>
+            <p class="stat-change positive">Tomorrow, 4:00 PM</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Feedback Received</p>
+            <h3 class="stat-value">2</h3>
+            <p class="stat-change neutral">From past sessions</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- LEFT: AVAILABLE SLOTS -->
+        <div class="col-lg-8">
+          <h6 class="section-label mb-3">Available Slots</h6>
+
+          <!-- FILTER -->
+          <div class="exp-filters mb-3">
+            <select class="auth-input exp-filter-select">
+              <option value="">All Types</option>
+              <option>DSA Round</option>
+              <option>System Design</option>
+              <option>HR Round</option>
+              <option>Full Mock</option>
+            </select>
+            <select class="auth-input exp-filter-select">
+              <option value="">Any Date</option>
+              <option>Today</option>
+              <option>Tomorrow</option>
+              <option>This Week</option>
+            </select>
+          </div>
+
+          <!-- SLOT CARDS -->
+          <div class="row g-3">
+
+            <div class="col-md-6">
+              <div class="slot-card">
+                <div class="slot-header">
+                  <div class="topbar-avatar">R</div>
+                  <div>
+                    <p class="slot-mentor">Rahul Mehta</p>
+                    <p class="slot-role">SDE @ Amazon · 2 YOE</p>
+                  </div>
+                  <span class="session-badge ms-auto">Available</span>
+                </div>
+                <div class="slot-details">
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Type</span>
+                    <span class="slot-detail-value">DSA Round</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Date</span>
+                    <span class="slot-detail-value">Tomorrow, 4:00 PM</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Duration</span>
+                    <span class="slot-detail-value">60 minutes</span>
+                  </div>
+                </div>
+                <button class="btn btn-cta w-100 mt-3" onclick="openBookingModal('Rahul Mehta', 'DSA Round', 'Tomorrow, 4:00 PM')">Book Slot</button>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="slot-card">
+                <div class="slot-header">
+                  <div class="topbar-avatar" style="background:#a100ff">P</div>
+                  <div>
+                    <p class="slot-mentor">Priya Sharma</p>
+                    <p class="slot-role">SDE @ Microsoft · 3 YOE</p>
+                  </div>
+                  <span class="session-badge ms-auto">Available</span>
+                </div>
+                <div class="slot-details">
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Type</span>
+                    <span class="slot-detail-value">System Design</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Date</span>
+                    <span class="slot-detail-value">Sat, 11:00 AM</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Duration</span>
+                    <span class="slot-detail-value">45 minutes</span>
+                  </div>
+                </div>
+                <button class="btn btn-cta w-100 mt-3" onclick="openBookingModal('Priya Sharma', 'System Design', 'Sat, 11:00 AM')">Book Slot</button>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="slot-card">
+                <div class="slot-header">
+                  <div class="topbar-avatar" style="background:#007cc2">A</div>
+                  <div>
+                    <p class="slot-mentor">Arjun Patil</p>
+                    <p class="slot-role">Analyst @ TCS · 1 YOE</p>
+                  </div>
+                  <span class="session-badge ms-auto">Available</span>
+                </div>
+                <div class="slot-details">
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Type</span>
+                    <span class="slot-detail-value">HR Round</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Date</span>
+                    <span class="slot-detail-value">Sun, 3:00 PM</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Duration</span>
+                    <span class="slot-detail-value">30 minutes</span>
+                  </div>
+                </div>
+                <button class="btn btn-cta w-100 mt-3" onclick="openBookingModal('Arjun Patil', 'HR Round', 'Sun, 3:00 PM')">Book Slot</button>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="slot-card">
+                <div class="slot-header">
+                  <div class="topbar-avatar" style="background:#ea4335">S</div>
+                  <div>
+                    <p class="slot-mentor">Sneha Kulkarni</p>
+                    <p class="slot-role">SDE @ Google · 4 YOE</p>
+                  </div>
+                  <span class="session-badge ms-auto">Available</span>
+                </div>
+                <div class="slot-details">
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Type</span>
+                    <span class="slot-detail-value">Full Mock</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Date</span>
+                    <span class="slot-detail-value">Mon, 6:00 PM</span>
+                  </div>
+                  <div class="slot-detail-row">
+                    <span class="slot-detail-label">Duration</span>
+                    <span class="slot-detail-value">90 minutes</span>
+                  </div>
+                </div>
+                <button class="btn btn-cta w-100 mt-3" onclick="openBookingModal('Sneha Kulkarni', 'Full Mock', 'Mon, 6:00 PM')">Book Slot</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- RIGHT: FEEDBACK HISTORY -->
+        <div class="col-lg-4">
+          <h6 class="section-label mb-3">My Feedback History</h6>
+          <div class="d-flex flex-column gap-3">
+
+            <div class="feedback-card">
+              <div class="feedback-header">
+                <p class="feedback-mentor">Rahul Mehta</p>
+                <p class="feedback-session">DSA Round · 2 weeks ago</p>
+              </div>
+              <p class="feedback-text">"Good understanding of arrays and strings. Needs improvement in graph traversal — practice BFS/DFS problems daily. Communication was clear."</p>
+              <div class="feedback-rating">
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star">★</span>
+                <span class="feedback-score">4 / 5</span>
+              </div>
+            </div>
+
+            <div class="feedback-card">
+              <div class="feedback-header">
+                <p class="feedback-mentor">Priya Sharma</p>
+                <p class="feedback-session">HR Round · 1 month ago</p>
+              </div>
+              <p class="feedback-text">"Confident delivery. Work on structuring answers using STAR format. Good project knowledge and enthusiasm came through well."</p>
+              <div class="feedback-rating">
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="star filled">★</span>
+                <span class="feedback-score">5 / 5</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookingModal" onclick="closeBookingModal(event)">
+    <div class="booking-modal">
+      <h6 class="booking-modal-title">Confirm Booking</h6>
+      <div class="booking-details">
+        <div class="booking-row">
+          <span class="booking-label">Mentor</span>
+          <span class="booking-value" id="modalMentor">—</span>
+        </div>
+        <div class="booking-row">
+          <span class="booking-label">Type</span>
+          <span class="booking-value" id="modalType">—</span>
+        </div>
+        <div class="booking-row">
+          <span class="booking-label">Date & Time</span>
+          <span class="booking-value" id="modalDate">—</span>
+        </div>
+      </div>
+      <p class="booking-note">A confirmation email will be sent to your registered email address.</p>
+      <div class="d-flex gap-2 mt-4">
+        <button class="btn btn-cta flex-fill">Confirm Booking</button>
+        <button class="btn btn-secondary-outline flex-fill" onclick="closeBookingModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function openBookingModal(mentor, type, date) {
+      document.getElementById('modalMentor').textContent = mentor;
+      document.getElementById('modalType').textContent = type;
+      document.getElementById('modalDate').textContent = date;
+      document.getElementById('bookingModal').classList.add('active');
+    }
+
+    function closeBookingModal(e) {
+      if (!e || e.target === document.getElementById('bookingModal')) {
+        document.getElementById('bookingModal').classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
