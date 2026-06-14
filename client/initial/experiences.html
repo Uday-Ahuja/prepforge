@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepForge — Interview Experiences</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/images/logo-placeholder.png" alt="PrepForge" width="28" height="28" />
+      <span>PrepForge</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link"><span class="sidebar-icon">📊</span><span>Dashboard</span></a>
+      <a href="dsa.html" class="sidebar-link"><span class="sidebar-icon">⚡</span><span>DSA Tracker</span></a>
+      <a href="company.html" class="sidebar-link"><span class="sidebar-icon">🏢</span><span>Company Hub</span></a>
+      <a href="resources.html" class="sidebar-link"><span class="sidebar-icon">📚</span><span>Resources</span></a>
+      <a href="experiences.html" class="sidebar-link active"><span class="sidebar-icon">💬</span><span>Experiences</span></a>
+      <a href="mock-interview.html" class="sidebar-link"><span class="sidebar-icon">🎯</span><span>Mock Interviews</span></a>
+      <a href="placement.html" class="sidebar-link"><span class="sidebar-icon">📋</span><span>My Applications</span></a>
+    </nav>
+    <div class="sidebar-logout">
+      <a href="index.html" class="sidebar-link logout-link"><span class="sidebar-icon">🚪</span><span>Logout</span></a>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div id="dashboardMain">
+
+    <!-- TOP BAR -->
+    <header id="topBar">
+      <h5 class="topbar-title">Interview Experiences</h5>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" aria-label="Notifications">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"/>
+          </svg>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="topbar-avatar">U</div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main id="dashboardContent">
+
+      <div class="row g-4">
+
+        <!-- LEFT: FEED + FILTERS -->
+        <div class="col-lg-8">
+
+          <!-- FILTERS -->
+          <div class="exp-filters mb-4">
+            <select class="auth-input exp-filter-select">
+              <option value="">All Companies</option>
+              <option>TCS</option>
+              <option>Infosys</option>
+              <option>Accenture</option>
+              <option>Amazon</option>
+              <option>Microsoft</option>
+              <option>Google</option>
+            </select>
+            <select class="auth-input exp-filter-select">
+              <option value="">All Roles</option>
+              <option>SDE</option>
+              <option>SDE Intern</option>
+              <option>Analyst</option>
+              <option>Associate</option>
+            </select>
+            <select class="auth-input exp-filter-select">
+              <option value="">All Difficulties</option>
+              <option>Easy</option>
+              <option>Medium</option>
+              <option>Hard</option>
+            </select>
+          </div>
+
+          <!-- EXPERIENCE CARDS -->
+          <div class="d-flex flex-column gap-3">
+
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-company-badge" style="background:#ff9900">A</div>
+                <div>
+                  <p class="exp-company">Amazon</p>
+                  <p class="exp-meta">SDE Intern · 3 Rounds · <span class="difficulty medium">Medium</span></p>
+                </div>
+                <div class="ms-auto text-end">
+                  <p class="exp-author">Rahul Mehta</p>
+                  <p class="exp-date">2 days ago</p>
+                </div>
+              </div>
+              <p class="exp-summary">Got shortlisted through campus drive. OA had 2 DSA problems — sliding window and graph BFS. Technical round focused on trees and DP. Interviewer was friendly and gave hints when stuck.</p>
+              <div class="exp-tags mb-3">
+                <span class="topic-tag">Sliding Window</span>
+                <span class="topic-tag">BFS</span>
+                <span class="topic-tag">Trees</span>
+                <span class="topic-tag">DP</span>
+              </div>
+              <div class="exp-card-footer">
+                <button class="exp-upvote">▲ 24</button>
+                <button class="exp-expand-btn" onclick="toggleExp(this)">Read Full Experience</button>
+              </div>
+              <div class="exp-full" style="display:none;">
+                <hr class="exp-divider" />
+                <h6 class="exp-section-title">Round 1 — Online Assessment</h6>
+                <p class="exp-detail">Two problems in 90 minutes. First was a medium sliding window problem. Second was BFS on a grid. Completed both within time.</p>
+                <h6 class="exp-section-title">Round 2 — Technical Interview</h6>
+                <p class="exp-detail">Asked to implement a BST and write level order traversal. Then a DP problem on coin change. Discussed time and space complexity for all solutions.</p>
+                <h6 class="exp-section-title">Round 3 — HR + Leadership Principles</h6>
+                <p class="exp-detail">Standard behavioral questions mapped to Amazon's Leadership Principles. Prepare STAR format answers in advance.</p>
+                <h6 class="exp-section-title">Tips</h6>
+                <p class="exp-detail">Know your Leadership Principles cold. Practice explaining your approach out loud — communication matters as much as correctness.</p>
+              </div>
+            </div>
+
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-company-badge" style="background:#00a4ef">M</div>
+                <div>
+                  <p class="exp-company">Microsoft</p>
+                  <p class="exp-meta">SDE · 4 Rounds · <span class="difficulty hard">Hard</span></p>
+                </div>
+                <div class="ms-auto text-end">
+                  <p class="exp-author">Priya Sharma</p>
+                  <p class="exp-date">5 days ago</p>
+                </div>
+              </div>
+              <p class="exp-summary">Campus placement process. Coding test had 3 problems. All 4 interview rounds were purely DSA — trees, graphs, recursion and backtracking. No system design at fresher level.</p>
+              <div class="exp-tags mb-3">
+                <span class="topic-tag">Trees</span>
+                <span class="topic-tag">Graphs</span>
+                <span class="topic-tag">Backtracking</span>
+                <span class="topic-tag">Recursion</span>
+              </div>
+              <div class="exp-card-footer">
+                <button class="exp-upvote">▲ 31</button>
+                <button class="exp-expand-btn" onclick="toggleExp(this)">Read Full Experience</button>
+              </div>
+              <div class="exp-full" style="display:none;">
+                <hr class="exp-divider" />
+                <h6 class="exp-section-title">Round 1 — Coding Test</h6>
+                <p class="exp-detail">3 problems in 2 hours. Easy, medium, hard. Solved first two completely, got partial solution on third.</p>
+                <h6 class="exp-section-title">Rounds 2–4 — Technical Interviews</h6>
+                <p class="exp-detail">Each round had 2 DSA problems. Focus was on trees and graphs. Interviewers expected clean code and complexity analysis.</p>
+                <h6 class="exp-section-title">Tips</h6>
+                <p class="exp-detail">Microsoft values clean code over brute force. Always discuss approach before coding. Practice explaining your thinking aloud.</p>
+              </div>
+            </div>
+
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-company-badge">T</div>
+                <div>
+                  <p class="exp-company">TCS</p>
+                  <p class="exp-meta">Analyst · 3 Rounds · <span class="difficulty easy">Easy</span></p>
+                </div>
+                <div class="ms-auto text-end">
+                  <p class="exp-author">Arjun Patil</p>
+                  <p class="exp-date">1 week ago</p>
+                </div>
+              </div>
+              <p class="exp-summary">TCS NQT was the main filter. Aptitude and verbal sections were straightforward. Technical interview covered DBMS, OS basics and one simple DSA problem. HR round was conversational.</p>
+              <div class="exp-tags mb-3">
+                <span class="topic-tag">DBMS</span>
+                <span class="topic-tag">OS</span>
+                <span class="topic-tag">Arrays</span>
+                <span class="topic-tag">HR</span>
+              </div>
+              <div class="exp-card-footer">
+                <button class="exp-upvote">▲ 18</button>
+                <button class="exp-expand-btn" onclick="toggleExp(this)">Read Full Experience</button>
+              </div>
+              <div class="exp-full" style="display:none;">
+                <hr class="exp-divider" />
+                <h6 class="exp-section-title">Round 1 — TCS NQT</h6>
+                <p class="exp-detail">Aptitude, verbal, reasoning and a coding section. The coding section had basic problems — easy arrays and strings. Focus more on aptitude speed.</p>
+                <h6 class="exp-section-title">Round 2 — Technical Interview</h6>
+                <p class="exp-detail">Questions on normalization, SQL queries, process scheduling in OS, and one array problem. All fundamentals — nothing tricky.</p>
+                <h6 class="exp-section-title">Round 3 — HR</h6>
+                <p class="exp-detail">Standard questions — introduce yourself, why TCS, strengths and weaknesses. Be confident and honest.</p>
+                <h6 class="exp-section-title">Tips</h6>
+                <p class="exp-detail">Clear the NQT cutoff first — that's the real filter. Revise CS subjects well. HR round is just a formality if you're confident.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- RIGHT: SUBMIT FORM -->
+        <div class="col-lg-4">
+          <div class="dash-card">
+            <h6 class="dash-card-title">Share Your Experience</h6>
+            <div class="mb-3">
+              <label class="auth-label">Company</label>
+              <select class="auth-input">
+                <option value="" disabled selected>Select company</option>
+                <option>TCS</option>
+                <option>Infosys</option>
+                <option>Accenture</option>
+                <option>Amazon</option>
+                <option>Microsoft</option>
+                <option>Google</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="auth-label">Role</label>
+              <input type="text" class="auth-input" placeholder="e.g. SDE Intern" />
+            </div>
+            <div class="mb-3">
+              <label class="auth-label">Number of Rounds</label>
+              <input type="number" class="auth-input" placeholder="e.g. 3" min="1" max="10" />
+            </div>
+            <div class="mb-3">
+              <label class="auth-label">Difficulty</label>
+              <select class="auth-input">
+                <option value="" disabled selected>Select difficulty</option>
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="auth-label">Your Experience</label>
+              <textarea class="auth-input" rows="5" placeholder="Describe your rounds, questions asked, tips..."></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="auth-label">Tips for Others</label>
+              <textarea class="auth-input" rows="3" placeholder="What would you tell someone preparing for this company?"></textarea>
+            </div>
+            <button class="btn btn-cta w-100">Submit Experience</button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function toggleExp(btn) {
+      const card = btn.closest('.exp-card');
+      const full = card.querySelector('.exp-full');
+      const isOpen = full.style.display === 'block';
+      full.style.display = isOpen ? 'none' : 'block';
+      btn.textContent = isOpen ? 'Read Full Experience' : 'Collapse';
+    }
+  </script>
+</body>
+</html>

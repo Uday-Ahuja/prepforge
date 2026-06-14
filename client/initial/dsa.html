@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepForge — DSA Tracker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/images/logo-placeholder.png" alt="PrepForge" width="28" height="28" />
+      <span>PrepForge</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link"><span class="sidebar-icon">📊</span><span>Dashboard</span></a>
+      <a href="dsa.html" class="sidebar-link active"><span class="sidebar-icon">⚡</span><span>DSA Tracker</span></a>
+      <a href="company.html" class="sidebar-link"><span class="sidebar-icon">🏢</span><span>Company Hub</span></a>
+      <a href="resources.html" class="sidebar-link"><span class="sidebar-icon">📚</span><span>Resources</span></a>
+      <a href="experiences.html" class="sidebar-link"><span class="sidebar-icon">💬</span><span>Experiences</span></a>
+      <a href="mock-interview.html" class="sidebar-link"><span class="sidebar-icon">🎯</span><span>Mock Interviews</span></a>
+      <a href="placement.html" class="sidebar-link"><span class="sidebar-icon">📋</span><span>My Applications</span></a>
+    </nav>
+    <div class="sidebar-logout">
+      <a href="index.html" class="sidebar-link logout-link"><span class="sidebar-icon">🚪</span><span>Logout</span></a>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div id="dashboardMain">
+
+    <!-- TOP BAR -->
+    <header id="topBar">
+      <h5 class="topbar-title">DSA Tracker</h5>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" aria-label="Notifications">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"/>
+          </svg>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="topbar-avatar">U</div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main id="dashboardContent">
+
+      <!-- STATS ROW -->
+      <div class="row g-3 mb-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Total Solved</p>
+            <h3 class="stat-value">142</h3>
+            <p class="stat-change positive">of 450 problems</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Overall Progress</p>
+            <h3 class="stat-value">58<span class="stat-unit">%</span></h3>
+            <p class="stat-change positive">+4% this week</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Current Streak</p>
+            <h3 class="stat-value">7<span class="stat-unit"> days</span></h3>
+            <p class="stat-change positive">Keep it up!</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Weak Area</p>
+            <h3 class="stat-value dsa-weak">DP</h3>
+            <p class="stat-change negative">25% completion</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACCORDION -->
+      <h6 class="section-label mb-3">Topic-wise Problems</h6>
+      <div class="accordion dsa-accordion" id="dsaAccordion">
+
+        <!-- ARRAYS -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn" type="button" data-bs-toggle="collapse" data-bs-target="#arrays">
+              <span class="topic-name">Arrays</span>
+              <span class="topic-progress-text">16 / 20</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:80%"></div></div>
+            </button>
+          </h2>
+          <div id="arrays" class="accordion-collapse collapse show" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Two Sum</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Best Time to Buy and Sell Stock</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Maximum Subarray</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Product of Array Except Self</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Container With Most Water</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STRINGS -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#strings">
+              <span class="topic-name">Strings</span>
+              <span class="topic-progress-text">14 / 20</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:70%"></div></div>
+            </button>
+          </h2>
+          <div id="strings" class="accordion-collapse collapse" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Valid Anagram</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Longest Common Prefix</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Longest Substring Without Repeating Characters</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Group Anagrams</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LINKED LISTS -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#linkedlists">
+              <span class="topic-name">Linked Lists</span>
+              <span class="topic-progress-text">9 / 15</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:60%"></div></div>
+            </button>
+          </h2>
+          <div id="linkedlists" class="accordion-collapse collapse" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Reverse Linked List</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Merge Two Sorted Lists</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Linked List Cycle</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">LRU Cache</span>
+                <span class="difficulty hard">Hard</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TREES -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#trees">
+              <span class="topic-name">Trees</span>
+              <span class="topic-progress-text">11 / 20</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:55%"></div></div>
+            </button>
+          </h2>
+          <div id="trees" class="accordion-collapse collapse" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Maximum Depth of Binary Tree</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Invert Binary Tree</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Binary Tree Level Order Traversal</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Lowest Common Ancestor</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GRAPHS -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#graphs">
+              <span class="topic-name">Graphs</span>
+              <span class="topic-progress-text">6 / 20</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:30%"></div></div>
+            </button>
+          </h2>
+          <div id="graphs" class="accordion-collapse collapse" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Number of Islands</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Clone Graph</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Course Schedule</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Word Ladder</span>
+                <span class="difficulty hard">Hard</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DYNAMIC PROGRAMMING -->
+        <div class="accordion-item dsa-accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button dsa-accordion-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#dp">
+              <span class="topic-name">Dynamic Programming</span>
+              <span class="topic-progress-text">5 / 20</span>
+              <div class="topic-progress-bar"><div class="topic-progress-fill" style="width:25%"></div></div>
+            </button>
+          </h2>
+          <div id="dp" class="accordion-collapse collapse" data-bs-parent="#dsaAccordion">
+            <div class="accordion-body dsa-accordion-body">
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">Climbing Stairs</span>
+                <span class="difficulty easy">Easy</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" checked />
+                <span class="problem-title mono">House Robber</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Coin Change</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">Longest Increasing Subsequence</span>
+                <span class="difficulty medium">Medium</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+              <div class="problem-row">
+                <input type="checkbox" class="problem-check" />
+                <span class="problem-title mono">0/1 Knapsack</span>
+                <span class="difficulty hard">Hard</span>
+                <a href="#" class="problem-link">LeetCode →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
