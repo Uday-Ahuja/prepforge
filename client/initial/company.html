@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepForge — Company Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/images/logo-placeholder.png" alt="PrepForge" width="28" height="28" />
+      <span>PrepForge</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link">
+        <span class="sidebar-icon">📊</span><span>Dashboard</span>
+      </a>
+      <a href="dsa.html" class="sidebar-link">
+        <span class="sidebar-icon">⚡</span><span>DSA Tracker</span>
+      </a>
+      <a href="company.html" class="sidebar-link active">
+        <span class="sidebar-icon">🏢</span><span>Company Hub</span>
+      </a>
+      <a href="resources.html" class="sidebar-link">
+        <span class="sidebar-icon">📚</span><span>Resources</span>
+      </a>
+      <a href="experiences.html" class="sidebar-link">
+        <span class="sidebar-icon">💬</span><span>Experiences</span>
+      </a>
+      <a href="mock-interview.html" class="sidebar-link">
+        <span class="sidebar-icon">🎯</span><span>Mock Interviews</span>
+      </a>
+      <a href="placement.html" class="sidebar-link">
+        <span class="sidebar-icon">📋</span><span>My Applications</span>
+      </a>
+    </nav>
+    <div class="sidebar-logout">
+      <a href="index.html" class="sidebar-link logout-link">
+        <span class="sidebar-icon">🚪</span><span>Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div id="dashboardMain">
+
+    <!-- TOP BAR -->
+    <header id="topBar">
+      <h5 class="topbar-title">Company Hub</h5>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" aria-label="Notifications">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"/>
+          </svg>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="topbar-avatar">U</div>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main id="dashboardContent">
+
+      <!-- COMPANY CARDS GRID -->
+      <div class="mb-5">
+        <h6 class="section-label mb-3">Select a Company</h6>
+        <div class="row g-3">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('tcs')">
+              <div class="company-logo-placeholder">T</div>
+              <div>
+                <p class="company-name">TCS</p>
+                <p class="company-type">Service Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('infosys')">
+              <div class="company-logo-placeholder" style="background:#007cc2">I</div>
+              <div>
+                <p class="company-name">Infosys</p>
+                <p class="company-type">Service Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('accenture')">
+              <div class="company-logo-placeholder" style="background:#a100ff">A</div>
+              <div>
+                <p class="company-name">Accenture</p>
+                <p class="company-type">Service Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('amazon')">
+              <div class="company-logo-placeholder" style="background:#ff9900">A</div>
+              <div>
+                <p class="company-name">Amazon</p>
+                <p class="company-type">Product Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('microsoft')">
+              <div class="company-logo-placeholder" style="background:#00a4ef">M</div>
+              <div>
+                <p class="company-name">Microsoft</p>
+                <p class="company-type">Product Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="company-card" onclick="showSection('google')">
+              <div class="company-logo-placeholder" style="background:#ea4335">G</div>
+              <div>
+                <p class="company-name">Google</p>
+                <p class="company-type">Product Based</p>
+              </div>
+              <span class="company-arrow">→</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- COMPANY DETAIL SECTIONS -->
+
+      <!-- TCS -->
+      <div class="company-section" id="tcs">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm">T</div>
+          <div>
+            <h5 class="company-section-title">TCS — Tata Consultancy Services</h5>
+            <span class="company-tag service">Service Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>TCS NQT (National Qualifier Test) — Aptitude + Coding</li>
+                <li>Technical Interview — DSA, DBMS, OS, OOPs</li>
+                <li>Managerial Interview</li>
+                <li>HR Interview</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Arrays</span>
+                <span class="topic-tag">Strings</span>
+                <span class="topic-tag">Sorting</span>
+                <span class="topic-tag">Searching</span>
+                <span class="topic-tag">Recursion</span>
+                <span class="topic-tag">Basic DP</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Quantitative</span>
+                <span class="topic-tag">Logical Reasoning</span>
+                <span class="topic-tag">Verbal Ability</span>
+                <span class="topic-tag">Coding MCQs</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Clear NQT aptitude sections — practice daily</li>
+                <li>Solve 50+ easy DSA problems on LeetCode</li>
+                <li>Revise core CS subjects (DBMS, OS, Networks)</li>
+                <li>Practice HR questions and communication</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View TCS Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- INFOSYS -->
+      <div class="company-section" id="infosys">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm" style="background:#007cc2">I</div>
+          <div>
+            <h5 class="company-section-title">Infosys</h5>
+            <span class="company-tag service">Service Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>Online Assessment — Aptitude + Verbal + Puzzle</li>
+                <li>Technical Interview — CS fundamentals</li>
+                <li>HR Interview</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Arrays</span>
+                <span class="topic-tag">Linked Lists</span>
+                <span class="topic-tag">Stacks</span>
+                <span class="topic-tag">Queues</span>
+                <span class="topic-tag">Basic Trees</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Puzzles</span>
+                <span class="topic-tag">Verbal Reasoning</span>
+                <span class="topic-tag">Quantitative</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Focus on verbal and puzzle sections</li>
+                <li>Revise data structures basics</li>
+                <li>Practice CS fundamentals — OOPs, DBMS</li>
+                <li>Mock HR rounds for communication</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View Infosys Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACCENTURE -->
+      <div class="company-section" id="accenture">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm" style="background:#a100ff">A</div>
+          <div>
+            <h5 class="company-section-title">Accenture</h5>
+            <span class="company-tag service">Service Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>Cognitive and Technical Assessment</li>
+                <li>Communication Assessment</li>
+                <li>Technical Interview</li>
+                <li>HR Interview</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Arrays</span>
+                <span class="topic-tag">Strings</span>
+                <span class="topic-tag">Basic Sorting</span>
+                <span class="topic-tag">Searching</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Cognitive Ability</span>
+                <span class="topic-tag">Verbal English</span>
+                <span class="topic-tag">Attention to Detail</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Practice cognitive ability tests</li>
+                <li>Improve English communication</li>
+                <li>Revise basic DSA and CS concepts</li>
+                <li>Prepare for situational HR questions</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View Accenture Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AMAZON -->
+      <div class="company-section" id="amazon">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm" style="background:#ff9900">A</div>
+          <div>
+            <h5 class="company-section-title">Amazon</h5>
+            <span class="company-tag product">Product Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>Online Assessment — 2 DSA problems + Work Simulation</li>
+                <li>Technical Phone Screen</li>
+                <li>4–5 Onsite rounds — DSA + System Design + Leadership Principles</li>
+                <li>Bar Raiser Round</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Trees</span>
+                <span class="topic-tag">Graphs</span>
+                <span class="topic-tag">Dynamic Programming</span>
+                <span class="topic-tag">Sliding Window</span>
+                <span class="topic-tag">Two Pointers</span>
+                <span class="topic-tag">Heaps</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Work Simulation</span>
+                <span class="topic-tag">Leadership Principles</span>
+                <span class="topic-tag">Situational Judgement</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Solve 150+ medium LeetCode problems</li>
+                <li>Master Amazon's 16 Leadership Principles</li>
+                <li>Practice STAR format for behavioural questions</li>
+                <li>Study system design basics</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View Amazon Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MICROSOFT -->
+      <div class="company-section" id="microsoft">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm" style="background:#00a4ef">M</div>
+          <div>
+            <h5 class="company-section-title">Microsoft</h5>
+            <span class="company-tag product">Product Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>Online Coding Test — 3 DSA problems</li>
+                <li>3–4 Technical Interviews — DSA + CS fundamentals</li>
+                <li>As Appropriate (AA) Round</li>
+                <li>HR Discussion</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Trees</span>
+                <span class="topic-tag">Graphs</span>
+                <span class="topic-tag">Linked Lists</span>
+                <span class="topic-tag">Recursion</span>
+                <span class="topic-tag">Backtracking</span>
+                <span class="topic-tag">DP</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Problem Solving</span>
+                <span class="topic-tag">CS Fundamentals</span>
+                <span class="topic-tag">OOPs Design</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Solve 100+ medium/hard LeetCode problems</li>
+                <li>Deep dive into OOPs and design patterns</li>
+                <li>Revise OS, DBMS, Networks thoroughly</li>
+                <li>Practice explaining your thought process aloud</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View Microsoft Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GOOGLE -->
+      <div class="company-section" id="google">
+        <div class="company-section-header">
+          <div class="company-logo-placeholder sm" style="background:#ea4335">G</div>
+          <div>
+            <h5 class="company-section-title">Google</h5>
+            <span class="company-tag product">Product Based</span>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Hiring Process</h6>
+              <ol class="info-list">
+                <li>Resume Shortlisting</li>
+                <li>Phone Screen — 1–2 DSA problems</li>
+                <li>4–5 Onsite rounds — DSA + System Design + Googliness</li>
+                <li>Hiring Committee Review</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">DSA Patterns</h6>
+              <div class="tag-group">
+                <span class="topic-tag">Graphs</span>
+                <span class="topic-tag">Dynamic Programming</span>
+                <span class="topic-tag">Tries</span>
+                <span class="topic-tag">Segment Trees</span>
+                <span class="topic-tag">Bit Manipulation</span>
+                <span class="topic-tag">Greedy</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Aptitude Focus</h6>
+              <div class="tag-group">
+                <span class="topic-tag">System Design</span>
+                <span class="topic-tag">Scalability</span>
+                <span class="topic-tag">Googliness</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card">
+              <h6 class="info-card-title">Preparation Roadmap</h6>
+              <ol class="info-list">
+                <li>Solve 200+ problems including hard LeetCode</li>
+                <li>Master system design — read Designing Data-Intensive Applications</li>
+                <li>Practice competitive programming problems</li>
+                <li>Prepare for behavioural — "Googliness" culture fit questions</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12">
+            <a href="experiences.html" class="btn btn-outline-accent">View Google Interview Experiences →</a>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.company-section').forEach(s => s.classList.remove('active'));
+      const target = document.getElementById(id);
+      target.classList.add('active');
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Auto-show section if URL has hash
+    window.addEventListener('load', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (hash) showSection(hash);
+    });
+  </script>
+</body>
+</html>

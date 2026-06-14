@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepForge — Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/images/logo-placeholder.png" alt="PrepForge" width="28" height="28" />
+      <span>PrepForge</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link active">
+        <span class="sidebar-icon">📊</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="dsa.html" class="sidebar-link">
+        <span class="sidebar-icon">⚡</span>
+        <span>DSA Tracker</span>
+      </a>
+      <a href="company.html" class="sidebar-link">
+        <span class="sidebar-icon">🏢</span>
+        <span>Company Hub</span>
+      </a>
+      <a href="resources.html" class="sidebar-link">
+        <span class="sidebar-icon">📚</span>
+        <span>Resources</span>
+      </a>
+      <a href="experiences.html" class="sidebar-link">
+        <span class="sidebar-icon">💬</span>
+        <span>Experiences</span>
+      </a>
+      <a href="mock-interview.html" class="sidebar-link">
+        <span class="sidebar-icon">🎯</span>
+        <span>Mock Interviews</span>
+      </a>
+      <a href="placement.html" class="sidebar-link">
+        <span class="sidebar-icon">📋</span>
+        <span>My Applications</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-logout">
+      <a href="index.html" class="sidebar-link logout-link">
+        <span class="sidebar-icon">🚪</span>
+        <span>Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div id="dashboardMain">
+
+    <!-- TOP BAR -->
+    <header id="topBar">
+      <h5 class="topbar-title">Dashboard</h5>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" aria-label="Notifications">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"/>
+          </svg>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="topbar-avatar">U</div>
+      </div>
+    </header>
+
+    <!-- DASHBOARD CONTENT -->
+    <main id="dashboardContent">
+
+      <!-- STATS CARDS -->
+      <div class="row g-3 mb-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Problems Solved</p>
+            <h3 class="stat-value">142</h3>
+            <p class="stat-change positive">+12 this week</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">DSA Completion</p>
+            <h3 class="stat-value">58<span class="stat-unit">%</span></h3>
+            <p class="stat-change positive">+4% this week</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Aptitude Score</p>
+            <h3 class="stat-value">76<span class="stat-unit">%</span></h3>
+            <p class="stat-change negative">-2% from last test</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <p class="stat-label">Mock Interviews</p>
+            <h3 class="stat-value">3</h3>
+            <p class="stat-change neutral">1 upcoming</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHARTS ROW -->
+      <div class="row g-3 mb-4">
+
+        <!-- Donut Chart Placeholder -->
+        <div class="col-lg-5">
+          <div class="dash-card">
+            <h6 class="dash-card-title">DSA Topic-wise Progress</h6>
+            <div class="chart-placeholder donut-placeholder">
+              <div class="donut-ring">
+                <div class="donut-center">58%</div>
+              </div>
+              <div class="donut-legend">
+                <div class="legend-item"><span class="legend-dot" style="background:#00c853"></span>Arrays 80%</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#00897b"></span>Strings 70%</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#1565c0"></span>Trees 55%</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#6a1b9a"></span>Graphs 30%</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#e65100"></span>DP 25%</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#333"></span>Others 40%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bar Chart Placeholder -->
+        <div class="col-lg-7">
+          <div class="dash-card">
+            <h6 class="dash-card-title">Weekly Problems Solved</h6>
+            <div class="chart-placeholder bar-placeholder">
+              <div class="bar-chart">
+                <div class="bar-group">
+                  <div class="bar" style="height:40%"></div>
+                  <span class="bar-label">Mon</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:70%"></div>
+                  <span class="bar-label">Tue</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:55%"></div>
+                  <span class="bar-label">Wed</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:90%"></div>
+                  <span class="bar-label">Thu</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:60%"></div>
+                  <span class="bar-label">Fri</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:30%"></div>
+                  <span class="bar-label">Sat</span>
+                </div>
+                <div class="bar-group">
+                  <div class="bar" style="height:20%"></div>
+                  <span class="bar-label">Sun</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM ROW -->
+      <div class="row g-3">
+
+        <!-- Upcoming Sessions -->
+        <div class="col-lg-6">
+          <div class="dash-card">
+            <h6 class="dash-card-title">Upcoming Mock Interviews</h6>
+            <div class="session-item">
+              <div class="session-info">
+                <p class="session-name">Rahul Mehta</p>
+                <p class="session-detail">DSA Round · Tomorrow, 4:00 PM</p>
+              </div>
+              <span class="session-badge">Confirmed</span>
+            </div>
+            <div class="session-item">
+              <div class="session-info">
+                <p class="session-name">Priya Sharma</p>
+                <p class="session-detail">System Design · Sat, 11:00 AM</p>
+              </div>
+              <span class="session-badge pending">Pending</span>
+            </div>
+            <div class="session-empty" id="noSessions" style="display:none;">
+              <p>No upcoming sessions. <a href="mock-interview.html">Book one</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="col-lg-6">
+          <div class="dash-card">
+            <h6 class="dash-card-title">Recent Activity</h6>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>
+                <p class="activity-text">Solved <span class="mono">Two Sum</span> — Arrays</p>
+                <p class="activity-time">2 hours ago</p>
+              </div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>
+                <p class="activity-text">Completed Aptitude test — Quantitative</p>
+                <p class="activity-time">Yesterday</p>
+              </div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>
+                <p class="activity-text">Uploaded resource — <span class="mono">Amazon SDE Sheet.pdf</span></p>
+                <p class="activity-time">2 days ago</p>
+              </div>
+            </div>
+            <div class="activity-item">
+              <span class="activity-dot"></span>
+              <div>
+                <p class="activity-text">Booked mock interview with Rahul Mehta</p>
+                <p class="activity-time">3 days ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
